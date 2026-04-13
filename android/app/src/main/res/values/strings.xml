@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ruleta Mannol</string>
+    <string name="title_activity_main">Ruleta Mannol</string>
+    <string name="package_name">com.mannol.ruleta</string>
+    <string name="custom_url_scheme">com.mannol.ruleta</string>
+</resources>
